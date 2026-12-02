@@ -30,15 +30,6 @@
 .reloj{--arte:url('assets/reloj.webp')}
 .vestimenta{border:0;--arte:radial-gradient(ellipse,#70212c,#290810 72%)}
 main{background:#290810}
-.asistencia{padding:3.3rem 1.3rem 3.8rem;--arte:radial-gradient(ellipse at top,#671927,#290810 74%)}
-.asistencia h2{color:var(--gold)}
-.asistencia form{display:grid;justify-items:center;gap:1rem;max-width:23rem;margin:1.4rem auto 0}
-.asistencia label,.asistencia legend{font-weight:bold}
-.asistencia input[id]{width:100%;font:inherit;padding:.65rem .8rem;border:1px solid #dcb178;border-radius:.5rem;background:#fff0ce;color:var(--ink)}
-.asistencia fieldset{width:100%;border:1px solid #dcb17888;border-radius:.5rem;padding:.6rem .45rem .85rem}
-.asistencia fieldset label{display:inline-flex;align-items:center;min-height:44px;margin-inline:.3rem;font-weight:normal}
-.asistencia input[type=radio]{accent-color:#e9ae76}
-.asistencia small{font-size:.93rem;color:#ffdfac;line-height:1.4}
 @media(prefers-reduced-motion:no-preference){.boton{transition:transform .22s,background .22s,box-shadow .22s}.boton:hover{transform:translateY(-2px);box-shadow:0 7px 16px #21030b80}.llegada{animation:llegada .65s ease-out both}@keyframes llegada{from{opacity:.35;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}}
 </style>
 </head>
@@ -88,20 +79,6 @@ main{background:#290810}
     <h2 id="vestimenta-titulo">Formal</h2>
     <img src="assets/trajes.webp" width="385" height="599" alt="Esmoquin oscuro y vestido largo de terciopelo borgoña, como inspiración" loading="lazy">
   </section>
-  <section class="panel asistencia" id="asistencia" aria-labelledby="asistencia-titulo">
-    <h2 id="asistencia-titulo">Confirma tu asistencia</h2>
-    <form id="rsvp">
-      <label for="rsvp-nombre">Nombre completo</label>
-      <input id="rsvp-nombre" name="nombre" autocomplete="name" required pattern=".*\S.*" maxlength="100">
-      <fieldset>
-        <legend>¿Podrás acompañarnos?</legend>
-        <label><input required type="radio" name="respuesta" value="sí asistiré"> Sí, asistiré</label>
-        <label><input type="radio" name="respuesta" value="no podré asistir"> No podré asistir</label>
-      </fieldset>
-      <button class="boton" type="submit">Abrir WhatsApp</button>
-      <small>Elige el chat de la persona que te invitó y envíale tu respuesta.</small>
-    </form>
-  </section>
   <section class="panel pergamino fotos" id="fotos" aria-labelledby="fotos-titulo">
     <div class="datos">
       <h2 id="fotos-titulo">Fotos de la noche</h2>
@@ -113,15 +90,6 @@ main{background:#290810}
   <footer>Prom Celans · Promoción 2026</footer>
 </main>
 <script>
-const rsvp = document.querySelector('#rsvp');
-rsvp.addEventListener('submit', event => {
-  event.preventDefault();
-  const datos = new FormData(rsvp);
-  const nombre = datos.get('nombre').trim();
-  const respuesta = datos.get('respuesta');
-  const mensaje = 'Hola, soy ' + nombre + '. Quiero confirmar que ' + respuesta + ' al Prom Celans.';
-  location.assign('https://wa.me/?text=' + encodeURIComponent(mensaje));
-});
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const entrada = new IntersectionObserver(items => {
     for (const item of items) {
@@ -130,7 +98,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       entrada.unobserve(item.target);
     }
   }, { threshold: 0.18 });
-  document.querySelectorAll('.bienvenida-contenido, .datos, .reloj-contenido, .vestimenta img, #rsvp')
+  document.querySelectorAll('.bienvenida-contenido, .datos, .reloj-contenido, .vestimenta img')
     .forEach(elemento => entrada.observe(elemento));
 }
 </script>
