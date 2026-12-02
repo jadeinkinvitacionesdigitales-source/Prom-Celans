@@ -30,10 +30,6 @@
 .reloj{--arte:url('assets/reloj.webp')}
 .vestimenta{border:0;--arte:radial-gradient(ellipse,#70212c,#290810 72%)}
 main{background:#290810}
-main [id]{scroll-margin-top:4rem}
-.saltos{position:sticky;top:0;z-index:3;display:flex;justify-content:space-evenly;gap:.2rem;padding:.35rem .2rem;background:#290810e8;backdrop-filter:blur(10px);border-bottom:1px solid #dbab7259}
-.saltos a{min-height:44px;display:grid;place-items:center;padding:.25rem;font-size:clamp(.84rem,3.4vw,1rem);color:var(--gold);text-decoration:none}
-.saltos a:hover{text-decoration:underline}
 .asistencia{padding:3.3rem 1.3rem 3.8rem;--arte:radial-gradient(ellipse at top,#671927,#290810 74%)}
 .asistencia h2{color:var(--gold)}
 .asistencia form{display:grid;justify-items:center;gap:1rem;max-width:23rem;margin:1.4rem auto 0}
@@ -61,9 +57,6 @@ main [id]{scroll-margin-top:4rem}
       <a class="texto-enlace" href="#evento">Ver detalles</a>
     </div>
   </header>
-  <nav class="saltos" aria-label="Secciones de la invitación">
-    <a href="#evento">Detalles</a><a href="#vestimenta">Vestimenta</a><a href="#asistencia">Confirmar</a><a href="#fotos">Fotos</a>
-  </nav>
   <section class="panel pergamino" id="evento" aria-labelledby="evento-titulo">
     <div class="datos">
       <h2 id="evento-titulo">La gran noche</h2>
