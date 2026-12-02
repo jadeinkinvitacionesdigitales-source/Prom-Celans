@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es-PA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#22070c">
+<title>Prom Celans · Masquerade Ball Party</title>
+<meta name="description" content="26 de diciembre de 2026 · 8:00 p. m. · Hotel W, Salón Great Room 2 · Vestimenta formal.">
+<link rel="canonical" href="https://jadeinkinvitacionesdigitales-source.github.io/Prom-Celans/compartir.html">
+<meta property="og:site_name" content="Jade Ink Invitaciones Digitales">
+<meta property="og:locale" content="es_PA">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prom Celans · Masquerade Ball Party">
+<meta property="og:description" content="26 de diciembre de 2026 · 8:00 p. m. · Hotel W, Salón Great Room 2 · Vestimenta formal.">
+<meta property="og:url" content="https://jadeinkinvitacionesdigitales-source.github.io/Prom-Celans/compartir.html">
+<meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/Prom-Celans/assets/vista-previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prom Celans, Masquerade Ball Party, con un antifaz dorado sobre terciopelo borgoña.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prom Celans · Masquerade Ball Party">
+<meta name="twitter:description" content="26 de diciembre de 2026 · 8:00 p. m. · Hotel W · Great Room 2.">
+<meta name="twitter:image" content="https://jadeinkinvitacionesdigitales-source.github.io/Prom-Celans/assets/vista-previa.jpg">
+<meta name="twitter:image:alt" content="Prom Celans, Masquerade Ball Party, con un antifaz dorado sobre terciopelo borgoña.">
+<link rel="stylesheet" href="estilo.css">
+<script src="app.js" defer></script>
+<style>
+.panel{--velo:#290810;background-image:linear-gradient(180deg,var(--velo),transparent clamp(2rem,7vw,5rem),transparent calc(100% - clamp(2rem,7vw,5rem)),var(--velo)),var(--arte,none)}
+.bienvenida{--arte:url('assets/bienvenida.webp')}
+.pergamino{--arte:url('assets/pergamino.webp')}
+.reloj{--arte:url('assets/reloj.webp')}
+.vestimenta{border:0;--arte:radial-gradient(ellipse,#70212c,#290810 72%)}
+main{background:#290810}
+@media(prefers-reduced-motion:no-preference){.boton{transition:transform .22s,background .22s,box-shadow .22s}.boton:hover{transform:translateY(-2px);box-shadow:0 7px 16px #21030b80}.llegada{animation:llegada .65s ease-out both}@keyframes llegada{from{opacity:.35;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}}
+
+/* Transparent ornaments sit near the panel edges, above the artwork and outside the copy. */
+.bienvenida,.reloj,.vestimenta,.fotos{overflow:hidden}
+.adorno-lateral{position:absolute;z-index:0;display:block;width:clamp(4.4rem,18%,7rem);aspect-ratio:1;pointer-events:none;background:url('assets/antifaces-laterales.png') no-repeat;background-size:200% 200%;filter:drop-shadow(0 4px 8px #16050790)}
+.adorno-dorado{top:15%;left:1%;background-position:0 0;transform:rotate(-13deg)}
+.adorno-negro{top:12%;right:0;background-position:100% 0;transform:rotate(12deg)}
+.adorno-borgona{bottom:3%;right:0;background-position:100% 100%;transform:rotate(10deg)}
+.reloj-contenido,.fotos .datos{position:relative;z-index:1}
+.adorno-dorado,.adorno-negro{aspect-ratio:1.21;background-size:200% 243%}
+.adorno-borgona{aspect-ratio:.85;background-size:200% 170%}
+
+.adorno-lateral{z-index:1;width:clamp(6rem,26%,10rem);background-image:url('./assets/antifaces-laterales.png?v=7')}
+.bienvenida-contenido,.reloj-contenido,.fotos .datos,.vestimenta>img,.vestimenta>h2,.vestimenta>.rotulo{z-index:2}
+.adorno-dorado{top:9%;left:1%}
+.adorno-negro{top:7%;right:1%}
+.entrada-accion{position:relative;z-index:2}
+.entrada .adorno-lateral{width:clamp(6rem,24vw,10rem);top:auto;bottom:5.5rem}
+.entrada .adorno-dorado{left:max(0.35rem,calc(50% - 17rem))}
+.entrada .adorno-negro{right:max(0.35rem,calc(50% - 17rem))}
+
+.adorno-lateral{width:clamp(8rem,35%,13rem)}
+.adorno-dorado{top:0;left:-3%;transform:rotate(-7deg)}
+.adorno-negro{top:0;right:-3%;transform:rotate(7deg)}
+.adorno-borgona{width:clamp(9rem,39%,14rem);bottom:-2%;right:-9%;transform:none}
+.entrada .adorno-lateral{width:clamp(7.5rem,33vw,12rem);bottom:4.5rem}
+.entrada .adorno-dorado{left:0}
+.entrada .adorno-negro{right:0}
+.vestimenta .adorno-abanico{width:clamp(10rem,45%,16rem);left:-22%;bottom:-6%;transform:none;aspect-ratio:.85;background-size:200% 170%;background-position:0 100%}
+</style>
+</head>
+<body>
+<section class="entrada" id="entrada" aria-label="Apertura de Prom Celans" hidden>
+  <video id="video" src="assets/apertura.mp4" poster="assets/apertura.webp" muted playsinline preload="auto" aria-hidden="true"></video>
+  <span class="adorno-lateral adorno-dorado" aria-hidden="true"></span>
+  <span class="adorno-lateral adorno-negro" aria-hidden="true"></span>
+  <div class="entrada-accion"><button id="abrir" class="boton" type="button">Abrir invitación</button></div>
+</section>
+<main id="invitacion">
+  <header class="panel bienvenida">
+    <span class="adorno-lateral adorno-dorado" aria-hidden="true"></span>
+    <div class="bienvenida-contenido">
+      <p class="rotulo">Noche de graduación · Promoción 2026</p>
+      <h1><img src="assets/logo.webp" width="453" height="365" alt="Prom Celans"></h1>
+      <p class="tema">Masquerade Ball Party</p>
+      <p class="mensaje">Acompáñanos a celebrar el cierre de una etapa inolvidable y el comienzo de nuevos sueños.</p>
+      <a class="texto-enlace" href="#evento">Ver detalles</a>
+    </div>
+  </header>
+  <section class="panel pergamino" id="evento" aria-labelledby="evento-titulo">
+    <div class="datos">
+      <h2 id="evento-titulo">La gran noche</h2>
+      <time class="fecha" datetime="2026-12-26T20:00:00-05:00">Sábado 26 de diciembre de 2026<br>8:00 p. m.</time>
+      <p class="hotel">Hotel W</p>
+      <p class="salon">Salón Great Room 2</p>
+      <p class="direccion">Calle 50 y Aquilino de la Guardia<br>Ciudad de Panamá</p>
+      <div class="acciones">
+        <a class="boton" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=W%20Panama%20Calle%2050%20y%20Aquilino%20de%20la%20Guardia">Google Maps</a>
+        <a class="boton" target="_blank" rel="noopener" href="https://www.waze.com/ul?q=W%20Panama%20Calle%2050%20Aquilino%20de%20la%20Guardia&amp;navigate=yes">Waze</a>
+      </div>
+    </div>
+  </section>
+  <section class="panel reloj" aria-labelledby="reloj-titulo">
+    <span class="adorno-lateral adorno-negro" aria-hidden="true"></span>
+    <div class="reloj-contenido">
+      <h2 id="reloj-titulo">Cuenta regresiva</h2>
+      <div class="contador" id="contador" aria-label="Tiempo para el evento">
+        <div><span data-unidad="dias">—</span>Días</div>
+        <div><span data-unidad="horas">—</span>Horas</div>
+        <div><span data-unidad="minutos">—</span>Min</div>
+        <div><span data-unidad="segundos">—</span>Seg</div>
+      </div>
+      <p id="estado" hidden>La noche de Prom Celans ya comenzó.</p>
+      <a class="boton" href="prom-celans.ics" download>Agregar al calendario</a>
+    </div>
+  </section>
+  <section class="panel vestimenta" id="vestimenta" aria-labelledby="vestimenta-titulo">
+    <span class="adorno-lateral adorno-abanico" aria-hidden="true"></span>
+    <p class="rotulo">Código de vestimenta</p>
+    <h2 id="vestimenta-titulo">Formal</h2>
+    <img src="assets/trajes.webp" width="385" height="599" alt="Esmoquin oscuro y vestido largo de terciopelo borgoña, como inspiración" loading="lazy">
+  </section>
+  <section class="panel pergamino fotos" id="fotos" aria-labelledby="fotos-titulo">
+    <span class="adorno-lateral adorno-borgona" aria-hidden="true"></span>
+    <div class="datos">
+      <h2 id="fotos-titulo">Fotos de la noche</h2>
+      <p>Comparte tus fotos en nuestra carpeta de Google Drive.</p>
+      <img class="qr" src="assets/qr-fotos.png" width="490" height="490" alt="Código QR de la carpeta de fotos de Prom Celans" loading="lazy">
+      <a class="boton" target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/1BCU2KqM2ihUO0LeJRinl8kg3ArVYIW1E?usp=sharing">Subir fotos</a>
+    </div>
+  </section>
+  <footer>Prom Celans · Promoción 2026</footer>
+</main>
+<script>
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const entrada = new IntersectionObserver(items => {
+    for (const item of items) {
+      if (!item.isIntersecting) continue;
+      item.target.classList.add('llegada');
+      entrada.unobserve(item.target);
+    }
+  }, { threshold: 0.18 });
+  document.querySelectorAll('.bienvenida-contenido, .datos, .reloj-contenido, .vestimenta img')
+    .forEach(elemento => entrada.observe(elemento));
+}
+</script>
+</body>
+</html>
+
+
