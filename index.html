@@ -42,11 +42,22 @@ main{background:#290810}
 .reloj-contenido,.fotos .datos{position:relative;z-index:1}
 .adorno-dorado,.adorno-negro{aspect-ratio:1.21;background-size:200% 243%}
 .adorno-abanico,.adorno-borgona{aspect-ratio:.85;background-size:200% 170%}
+
+.adorno-lateral{z-index:1;width:clamp(6rem,26%,10rem);background-image:url('./assets/antifaces-laterales.png?v=7')}
+.bienvenida-contenido,.reloj-contenido,.fotos .datos,.vestimenta>img,.vestimenta>h2,.vestimenta>.rotulo{z-index:2}
+.adorno-dorado{top:9%;left:1%}
+.adorno-negro{top:7%;right:1%}
+.entrada-accion{position:relative;z-index:2}
+.entrada .adorno-lateral{width:clamp(6rem,24vw,10rem);top:auto;bottom:5.5rem}
+.entrada .adorno-dorado{left:max(0.35rem,calc(50% - 17rem))}
+.entrada .adorno-negro{right:max(0.35rem,calc(50% - 17rem))}
 </style>
 </head>
 <body>
 <section class="entrada" id="entrada" aria-label="Apertura de Prom Celans" hidden>
   <video id="video" src="assets/apertura.mp4" poster="assets/apertura.webp" muted playsinline preload="auto" aria-hidden="true"></video>
+  <span class="adorno-lateral adorno-dorado" aria-hidden="true"></span>
+  <span class="adorno-lateral adorno-negro" aria-hidden="true"></span>
   <div class="entrada-accion"><button id="abrir" class="boton" type="button">Abrir invitación</button></div>
 </section>
 <main id="invitacion">
