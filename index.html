@@ -31,6 +31,17 @@
 .vestimenta{border:0;--arte:radial-gradient(ellipse,#70212c,#290810 72%)}
 main{background:#290810}
 @media(prefers-reduced-motion:no-preference){.boton{transition:transform .22s,background .22s,box-shadow .22s}.boton:hover{transform:translateY(-2px);box-shadow:0 7px 16px #21030b80}.llegada{animation:llegada .65s ease-out both}@keyframes llegada{from{opacity:.35;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}}
+
+/* Transparent ornaments sit near the panel edges, above the artwork and outside the copy. */
+.bienvenida,.reloj,.vestimenta,.fotos{overflow:hidden}
+.adorno-lateral{position:absolute;z-index:0;display:block;width:clamp(4.4rem,18%,7rem);aspect-ratio:1;pointer-events:none;background:url('assets/antifaces-laterales.png') no-repeat;background-size:200% 200%;filter:drop-shadow(0 4px 8px #16050790)}
+.adorno-dorado{top:15%;left:1%;background-position:0 0;transform:rotate(-13deg)}
+.adorno-negro{top:12%;right:0;background-position:100% 0;transform:rotate(12deg)}
+.adorno-abanico{bottom:1%;left:0;background-position:0 100%;transform:rotate(-10deg)}
+.adorno-borgona{bottom:3%;right:0;background-position:100% 100%;transform:rotate(10deg)}
+.reloj-contenido,.fotos .datos{position:relative;z-index:1}
+.adorno-dorado,.adorno-negro{aspect-ratio:1.21;background-size:200% 243%}
+.adorno-abanico,.adorno-borgona{aspect-ratio:.85;background-size:200% 170%}
 </style>
 </head>
 <body>
@@ -40,6 +51,7 @@ main{background:#290810}
 </section>
 <main id="invitacion">
   <header class="panel bienvenida">
+    <span class="adorno-lateral adorno-dorado" aria-hidden="true"></span>
     <div class="bienvenida-contenido">
       <p class="rotulo">Noche de graduación · Promoción 2026</p>
       <h1><img src="assets/logo.webp" width="453" height="365" alt="Prom Celans"></h1>
@@ -62,6 +74,7 @@ main{background:#290810}
     </div>
   </section>
   <section class="panel reloj" aria-labelledby="reloj-titulo">
+    <span class="adorno-lateral adorno-negro" aria-hidden="true"></span>
     <div class="reloj-contenido">
       <h2 id="reloj-titulo">Cuenta regresiva</h2>
       <div class="contador" id="contador" aria-label="Tiempo para el evento">
@@ -75,11 +88,13 @@ main{background:#290810}
     </div>
   </section>
   <section class="panel vestimenta" id="vestimenta" aria-labelledby="vestimenta-titulo">
+    <span class="adorno-lateral adorno-abanico" aria-hidden="true"></span>
     <p class="rotulo">Código de vestimenta</p>
     <h2 id="vestimenta-titulo">Formal</h2>
     <img src="assets/trajes.webp" width="385" height="599" alt="Esmoquin oscuro y vestido largo de terciopelo borgoña, como inspiración" loading="lazy">
   </section>
   <section class="panel pergamino fotos" id="fotos" aria-labelledby="fotos-titulo">
+    <span class="adorno-lateral adorno-borgona" aria-hidden="true"></span>
     <div class="datos">
       <h2 id="fotos-titulo">Fotos de la noche</h2>
       <p>Comparte tus fotos en nuestra carpeta de Google Drive.</p>
